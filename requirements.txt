@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+pandas
+python-dotenv
+httpx
+langchain
+langchain-google-genai
+langgraph
+matplotlib
+psycopg2-binary
