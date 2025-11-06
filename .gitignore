@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+
+# Environment variables
+.env
+*.env
+
+# Logs and temp
+*.log
+artifacts/
+
+# IDE and system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
