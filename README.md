@@ -120,6 +120,3 @@ Ranjith J.
 💡 Passionate about AI, LangChain, and agentic automation.
 🔗 GitHub
 
-🛡️ License
-
-This project is licensed under the MIT License — feel free to fork, improve, and build upon it.
